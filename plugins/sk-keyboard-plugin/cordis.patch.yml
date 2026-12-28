@@ -1,0 +1,3 @@
+- insert:
+    - id: sk-keyboard
+      name: '@local/pawwork-sk-keyboard'

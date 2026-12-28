@@ -1,0 +1,15 @@
+- insert:
+    - id: pdf-answers
+      name: '@local/pawwork-pdf-answers'
+      config: {}
+# The right-sidebar preview refuses files above its full-file read cap before
+# any renderer (including PDF Answers) sees them. Scanned textbooks with
+# embedded audio easily exceed the 32 MiB default; raise the cap for this
+# profile. Text-page reads keep their own small default.
+- id: workspace-files
+  name: '@deepseek-ai/dsh-api-workspace-files'
+  config:
+    maxBytes: 2097152
+    maxFileBytes: 268435456
+    maxLines: 5000
+    maxEntries: 2000

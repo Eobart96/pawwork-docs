@@ -1,0 +1,4 @@
+- insert:
+    - id: pdf-teacher
+      name: '@local/pawwork-pdf-teacher'
+      config: {}

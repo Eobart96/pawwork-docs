@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PDF Answers",
+    "description": "Opens PDFs from anywhere on the computer in the right sidebar with clickable answer markers; the agent reads marked tasks and inserts answers into the PDF. Also plays audio embedded in the PDF."
+  }
+}

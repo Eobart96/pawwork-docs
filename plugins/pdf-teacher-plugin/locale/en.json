@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PDF Check",
+    "description": "Teacher review layer for filled PDF workbooks: checks answers, records verdicts, and builds a separate checked PDF with corrections while leaving the original untouched."
+  }
+}
